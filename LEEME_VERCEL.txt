@@ -1,0 +1,21 @@
+BLACK GOLD MYSTERIES — EL DADO QUE CONOCE EL FUTURO
+Paquete estático para Vercel.
+
+ARCHIVOS
+- index.html: experiencia para el espectador y panel privado del mago.
+- vercel.json: configuración básica de publicación estática.
+
+PUBLICACIÓN
+1. Sube ambos archivos a la raíz de un repositorio de GitHub.
+2. En Vercel, importa ese repositorio.
+3. No necesitas configurar Build Command ni Output Directory; es una página estática.
+4. Publica el proyecto.
+5. Abre https://TU-DOMINIO.vercel.app/?panel=1 para ver los seis enlaces NFC.
+
+ETIQUETAS
+Cada cara del dado tiene un identificador distinto. En el panel, copia el enlace de la cara correspondiente y escríbelo en una etiqueta NFC como registro URL/URI.
+
+NOTAS
+- La animación, los efectos visuales y el audio se ejecutan en el navegador. El audio y la vibración requieren interacción y compatibilidad del teléfono.
+- El sistema revela el resultado asociado al enlace NFC escaneado; la etiqueta no detecta por sí sola la cara física del dado.
+- Antes de fabricar el dado, prueba el alcance de lectura y la interferencia entre etiquetas muy próximas. Un dado metálico puede bloquear la lectura.
